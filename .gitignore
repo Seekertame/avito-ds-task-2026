@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.executed.ipynb
+.idea/
+.vscode/
+.env
+.env.*
+
+# Данные и материалы задания
+/DS Bootcamp Classic ML + LLM 27w1/*
+!/DS Bootcamp Classic ML + LLM 27w1/pack_submission.py
+/Авито задание.md
+*.csv
+*.csv.gz
+*.zip
+
+# Модели, кэши и прогнозы
+/models/
+/.nlp_cache/
+/.optimization_cache/
+/.ensemble_cache/
+/catboost_info/
+/.pack_check_*/
+/submission-top10.txt
+*.cbm
+*.onnx
+*.npz
